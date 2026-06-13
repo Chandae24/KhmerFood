@@ -1,0 +1,7 @@
+
+> my-project@0.1.0 dev /vercel/share/v0-project
+> next dev
+
+sh: line 1: next: command not found
+ ELIFECYCLE  Command failed.
+ WARN   Local package.json exists, but node_modules missing, did you mean to install?
